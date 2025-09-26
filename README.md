@@ -1,7 +1,7 @@
 # Spring Boot Redis Demo
 
 本项目是一个基于Spring Boot和Redis的示例项目，演示了Redis在分布式系统中的常见应用场景，包括分布式锁、事务操作等。
-
+所有的功能均有测试用例，可以自行运行
 ## 功能特性
 
 ### 1. Redis基础配置
